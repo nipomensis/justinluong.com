@@ -3,13 +3,22 @@ layout: current-research
 permalink: /menu/currentpeople.html
 
 sections: 
-    - title: "Kees Hood, PhD Student"
+    - title: "Kees Hood (PhD Student)"
       image:
           name: KeesHood.JPG
           alt: A photo of Kees in the field
           style: right
       content: |
             As a PhD student in the Luong lab, I’ll be studying plant-pollinator interactions in grassland restorations in California using traditional pollinator survey techniques paired with floral eDNA methods. I graduated from UC Davis in 2023, and worked a variety of field based positions before joining the lab, from surveying high intensity burn scars in the Sierra Nevadas, restoring prairie on the great plains of Nebraska, surveying rangeland plant diversity across California with Point Blue, to leading a crew monitoring long term shrub health and recruitment in the Mojave desert for the Abella lab. Outside of the lab, I enjoy botanizing on my own time, gardening, and walking around. It’s impossible to choose among the dizzying diversity of plants in California’s grasslands, but my favorites include _Asclepias californica_, _Wyethia angustifolia_, and _Caulanthus inflatus_!   
+            <hr>
+
+    - title: "Cynthia Cabrejo Sanchez (PhD Student)"
+      image:
+          name: Cynthia.JPG
+          alt: A photo of Cynthia in the field
+          style: right
+      content: |
+            ¡Hola! I am a PhD student studying how native California grasses respond to environmental stressors, such as water limitation, belowground herbivory, and soil warming. Through the examination of plant physiological responses and leaf and root traits, I aim to understand how the interaction of these stressors affects plant growth and resilience to support decision-making in grassland restoration projects and management practices. I am from Peru, where I earned a degree in Animal Science and a master’s in Animal Production at Universidad Nacional Agraria La Molina. My research focused on analyzing the condition and health state of High Andean rangelands. I have worked on research in the Peruvian Amazon Rainforest and the Tropical Dry Forest on the north coast of Peru. My background shaped my interest in understanding both the ecology of grasslands and their relationship to people's livelihoods in a changing global environment. My favorite California plant is _Muhlenbergia rigens_, and my favorite Peruvian plant is _Cinnagrostis vicunarum_, formerly known as _Calamagrostis vicunarum_, which is a native grass of the high Andes.   
             <hr>
 
     - title: "Angelina Garcia (M.S. Student)"
@@ -157,6 +166,15 @@ sections:
           style: right
       content: |
             Hi!  My name is Dylan and I am a current junior majoring in Ecosystem Management and Forestry, and Conservation and Resource Studies.  I’m from San Francisco and enjoy fishing and herping around the Bay Area. I particularly love salamanders and snakes, my favorites being the California giant salamander (_Dicamptodon ensatus_), and the rubber boa (_Charina bottae_).  My first exposure to habitat restoration was through a youth internship with the Golden Gate National Parks Conservancy.  My favorite native plant is the coast redwood (_Sequoia sempervirens_).  It might not be the most original pick, but some of my favorite times have been spent in and around redwood groves.  I also love swimming when I can, and teaching swimming when I’m home in SF.        
+            <hr>
+
+    - title: "Vivienne Yu (Lab Assistant)"
+      image:
+          name: DylanWu.jpg
+          alt: A photo of Dylan Wu
+          style: right
+      content: |
+            Yo! I’m a 3rd year studying Society and Environment. As a San Francisco native, my love and curiosity for the natural world arose from visiting the local zoos and natural history museums throughout my childhood. Thus far, I’ve worked with the San Francisco Environment Department, Oakland Zoo, and various other youth organizations with the common thread of fighting for just, resilient, and thriving futures for all. I’m drawn towards critical, interdisciplinary approaches to sustainability & urban issues, nature-based climate solutions, and youth movements for change. Rangelands science and conservation is a newer interest of mine, but I’ve had a blast so far! Outside of the lab, you’ll find me jamming out to my favorite records, petting a stranger's dog, or in the aisles of an art supply shop. Some of my favorite native plants are _Trichostema lanatum_ and _Darlingtonia californica_!        
             <hr>
 
     - title: "Kai Zerbo (Lab Assistant)"
