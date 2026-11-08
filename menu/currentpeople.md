@@ -14,7 +14,7 @@ sections:
 
     - title: "Cynthia Cabrejo Sanchez (PhD Student)"
       image:
-          name: Cynthia.JPG
+          name: Cynthia.jpg
           alt: A photo of Cynthia in the field
           style: right
       content: |
@@ -170,7 +170,7 @@ sections:
 
     - title: "Vivienne Yu (Lab Assistant)"
       image:
-          name: DylanWu.jpg
+          name: VivienneYu.jpeg
           alt: A photo of Dylan Wu
           style: right
       content: |
