@@ -17,7 +17,7 @@
   germination_rate: "Moderate; variable"
 
   sowing_notes: "Surface to 0.5 cm; avoid burying deep. Likes well-drained seed beds."
-  sources: []
+  #sources: []
 
 - common_name: "California Brome"
   scientific_name: "Bromus carinatus"
@@ -36,7 +36,7 @@
   germination_rate: "High with fresh seed"
 
   sowing_notes: "Sow 0.5–1 cm; easy starter species. Great as a “nurse grass” with slower natives."
-  sources: []
+  #sources: []
   
 - common_name: "Tufted Hairgrass"
   scientific_name: "Deschampsia cespitosa"
@@ -55,7 +55,7 @@
   germination_rate: "Moderate; can be slow"
 
   sowing_notes: "Surface sow or barely cover; keep consistently moist. Best for wetter seed beds."
-  sources: []
+  #sources: []
 
 - common_name: "Purple Needlegrass"
   scientific_name: "Nassella pulchra"
@@ -74,7 +74,7 @@
   germination_rate: "Moderate to high with fresh seed"
 
   sowing_notes: "Sow shallow (0–0.5 cm). Fall sowing mimics natural rains; avoid soggy soils."
-  sources: []
+  #sources:
 
 
 - common_name: "Creeping Wildrye"
@@ -94,17 +94,22 @@
   germination_rate: "Moderate; improves with stratification"
 
   sowing_notes: "Sow shallow; tolerates heavier soils. Good where moisture lingers into spring."
-  sources: []
+  sources:
+    - label: "Calscape"
+      url: "https://calscape.org/plant/2179/Elymus-triticoides-(Creeping-Wild-Rye)/"
+      label: "USDA NRCS Plant Guide"
+      url: "https://www.nrcs.usda.gov/plantmaterials/capmcpg9969.pdf"
+      
 
 
 - common_name: "California Oatgrass"
-  scientific_name: "Danthonia Cal"
+  scientific_name: "Danthonia californica"
   family: "Poaceae"
   photo: "seedlibrary/0000_0000_0715_0716.jpeg"   # put image in /assets/img/seedlibrary/
   photo_alt: "Danthonia Californica seedling"
-  short_bio: "Placeholder"
-  region: "CA, OR, WA"
-  habitat: "Placeholder"
+  short_bio: "Hardy, drought tolerant perennial bunchgrass. Cleistogamous seeds."
+  region: "CA, OR, WA, MT, WY"
+  habitat: "Prairie, moist meadows, uplands"
 
   # Quick germination facts 
   pretreatment: "Cold moist stratification"
@@ -116,10 +121,12 @@
 
   sowing_notes: "Surface to 0.5 cm; keep evenly moist. Avoid waterlogging."
   sources:
-    - label: "USDA PLANTS profile"
-      url: "https://plants.usda.gov/"
-    - label: "Local protocol (placeholder)"
-      url: ""
+    - label: "USDA NRCS Plant Guide
+      url: "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_daca3.pdf"
+      label: "Calscape"
+      url: "https://calscape.org/plant/1202/Danthonia-californica-(California-Oatgrass)-2"
+   # - label: "Local protocol (placeholder)"
+    #  url: ""
 
       
 - common_name: "Blue wildrye"
@@ -143,8 +150,10 @@
   sources:
     - label: "USDA PLANTS profile"
       url: "https://plants.usda.gov/"
-    - label: "Local protocol (placeholder)"
-      url: ""
+      label: "USDA NRCS Plant Guide"
+      url: "https://calscape.org/plant/1382/Elymus-glaucus-(Blue-Wildrye)"
+  #  - label: "Local protocol (placeholder)"
+    #  url: ""
 
 - common_name: "California poppy"
   scientific_name: "Eschscholzia californica"
@@ -161,13 +170,18 @@
   days_to_germinate: "7–14 days"
   germination_rate: "60–90%"
   sowing_notes: "Sow shallow; do not bury deeply. Let soil surface dry slightly between mistings."
-  sources: []
+  sources:
+    - label: "Calscape"
+      url: "https://calscape.org/plant/1602/Eschscholzia-californica-(California-Poppy)/"
+      label: "USDA PLANTS Database"
+      url: "https://plants.sc.egov.usda.gov/plant-profile/ESCA2"
+      
 
 - common_name: "Narrowloeaf Milkweed"
   scientific_name: "Asclepias fascicularis"
   family: "Apocynaceae"
-  photo: "seedlibrary/"
-  photo_alt: ""
+  photo: "seedlibrary/330px-Asclepias_fascicularis.jpg"
+  photo_alt: "Narrowleaf milkweed flowers"
   short_bio: "Drought tolerant perennial forb, up to 3 feet tall. Very important host for Monarch butterflies. Winter dormant."
   region: "CA, OR, WA, ID, NV, Mexico"
   habitat: "Grassland, woodland, riparian zones, chaparral"
@@ -178,12 +192,18 @@
   days_to_germinate: "7–21 days, sometimes up to 2 months"
   germination_rate: "80-87%"
   sowing_notes: "Surface to 0.5 cm. Likes moist, well drained soil."
-  sources: []
+  sources:
+    - label: "USDA NRCS Plant Guide"
+      url: "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_asfa.pdf"
+      label: "Calscape"
+      url: "https://calscape.org/plant/434/Asclepias-fascicularis-(Narrow-Leaf-Milkweed)"
+    - label: "Photo: Wikimedia Commons"
+      url: "https://commons.wikimedia.org/wiki/File:Asclepias_fascicularis.jpg"
 
 - common_name: "Yellowray Goldfields"
   scientific_name: "Lasthenia glabrata"
   family: "Asteraceae"
-  photo: "seedlibrary/"
+  photo: "seedlibrary/500px-Lasthenia_glabrata_1.jpg"
   photo_alt: ""
   short_bio: "Annual wildflower of coastal salt marshes. Endemic to California."
   region: "CA"
@@ -195,13 +215,19 @@
   days_to_germinate: "7-14"
   germination_rate: "65%"
   sowing_notes: "Surface to 0.5 cm. Likes moist soil."
-  sources: []
+  sources:
+    - label: "Calscape"
+      url: "https://calscape.org/plant/2090/Lasthenia-glabrata-(Yellow-Rayed-Lasthenia)"
+      label: "Lady Bird Johnson Wildflower Center"
+      url: "https://www.wildflower.org/plants/result.php?id_plant=LAGL4"
+      label: "Photo: Wikimedia Commons"
+      url: "https://commons.wikimedia.org/wiki/File:Lasthenia_glabrata_1.JPG""
   
 - common_name: "Woolly Sunflower"
   scientific_name: "Eriophyllum lanatum"
   family: "Asteraceae"
-  photo: "seedlibrary/"
-  photo_alt: ""
+  photo: "seedlibrary/500px-Eriophyllum_lanatum_kz03.jpg"
+  photo_alt: "Woolly Sunflower in bloom"
   short_bio: "Drought tolerant perennial wildflower, generally up to 2 feet tall. Pollinator habitat."
   region: "CA, OR, WA, ID, NV, MO, WY"
   habitat: "Rocky areas, bluffs, dry grasslands"
@@ -211,5 +237,11 @@
   temp: "10°C"
   days_to_germinate: "14 to 30 days"
   germination_rate: "80-87%"
-  sowing_notes: "Surface to 0.5 cm. Likes moist, well drained soil."
-  sources: []
+  sowing_notes: "Surface to 0.5 cm. Likes moist, well drained soil. May fall sow for natural cold strat."
+  sources:
+    - label: "USDA NRCS Plant Guide"
+      url: "https://www.nrcs.usda.gov/plantmaterials/wapmcpg10180.pdf"
+      label: "Calscape"
+      url: "https://calscape.org/plant/1558/Eriophyllum-lanatum-(Common-Woolly-Sunflower)"
+    - label: "Photo: Wikimedia Commons"
+      url: "https://commons.wikimedia.org/wiki/File:Eriophyllum_lanatum_kz03.jpg"
