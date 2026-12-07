@@ -14,10 +14,27 @@ permalink: /menu/publications.html
      target="_blank" rel="noopener">View on Google Scholar</a>
 </section>
 
-**20. Drought-stress in *Lupinus bicolor* leads to earlier flowering and seeding times** 
+
+**22. Trait-based approaches to restoration ecology: Synthesizing insights from diverse systems** 
 <br>
-*Madroño*, *Accepted*. Phillipson CN, Baker EJ, Ando K, Cullear R, **Luong JC**
+(2026) *Ecological Applications*. 32(2) Briand JK, Hosler SC, Merchant TK, Vinebrooke RD, Ostertag R, Symons CC, Cadotte MW, Eviner VT, Bracken ME, Carlson RR, Henn JJ, Garbowski M, Bauer JT, **Luong JC**, Atkinson J, Hughes AR, Adams CR, Bates AE, Funk JL, Love AE, Zheng L, Galloway E, Green SJ
 <br>
+<https://doi.org/10.1038/s41559-026-02989-4>
+<hr>
+
+**21. Drought-stress in *Lupinus bicolor* leads to earlier flowering and seeding times** 
+<br>
+(2026) *Madroño*, 73(1). Phillipson CN, Baker EJ, Ando K, Cullear R, **Luong JC**
+<br>
+<https://doi.org/10.3120/0024-9637-250031>
+<hr>
+
+**20. Growth form and lifespan of herbaceous species mediate the role of traits in short-term drought response** 
+<br>
+(2026) *Nature Ecology & Evolution*, 10, 512-522. Worthy SJ, **Luong JC**, Wainwright BE, IDE Network (multiple authors), & JL Funk
+<br>
+<https://doi.org/10.1038/s41559-026-02989-4>  
+[View pdf]({{site.baseurl}}/assets/pdf/Worthy et al Nature EE 2026.pdf)   
 <hr>
 
 **19. Assessing aggregate stability methods to inform restoration in California coastal grasslands** 
@@ -44,7 +61,7 @@ permalink: /menu/publications.html
 <br>
 (2025) *American Journal of Botany* e70020. Nguyen PV, **Luong JC**, Wishingrad V, Stratton LC, Loik ME, Meyer RS. 
 <br>
-<https://doi.org/10.1002/ajb2.70020>  
+<https://doi.org/10.1002/ajb2.70020> - *cover image  
 <hr>
 
 **15. Drought and vegetation restoration lead to shifts in soil microbial diversity and co‐occurrence networks in California coastal prairie** 
@@ -101,7 +118,7 @@ permalink: /menu/publications.html
 <br>
 (2022) *Trends in Ecology and Evolution 37*(9): 777-788. Holl KD, **Luong JC**, Brancalion PHS. 
 <br>
-<https://doi.org/10.1016/j.tree.2022.05.002>  
+<https://doi.org/10.1016/j.tree.2022.05.002> - *cover image  
 [View pdf]({{site.baseurl}}/assets/pdf/Holl et al. - Biotic homogenization - 2022.pdf)  
 <hr>
 
